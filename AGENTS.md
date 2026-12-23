@@ -116,7 +116,7 @@ Changing `AT+UART=` requires reconfiguring this device's own UART to match immed
 
 ## Dependencies
 
-- SensESP ^3.4.0 — IoT framework (WiFi, web UI, Signal K)
+- SensESP, pinned to upstream `49fdb8a` (3.6.0 + SignalK/SensESP#1096) — IoT framework (WiFi, web UI, Signal K)
 - SensESP/NMEA0183 — NMEA 0183 sentence parsing
 - NMEA2000-library v4.17.2 — NMEA 2000 message handling
 - NMEA2000_twai — ESP32 TWAI (CAN) driver
